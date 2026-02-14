@@ -1,0 +1,8 @@
+{
+  "name": "Unitree Go2 Sentinel Control",
+  "description": "A high-end command center for Unitree Go2 robots, featuring autonomous waypoint navigation, ROS2 integration simulation, intruder detection, and mission management.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}

@@ -1,0 +1,13 @@
+# Frontend
+APP/node_modules
+APP/dist
+APP/.env.local
+
+# Python / API
+**/__pycache__/
+*.pyc
+*.db
+venv/
+
+# OS
+.DS_Store
